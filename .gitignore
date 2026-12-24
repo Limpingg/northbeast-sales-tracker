@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Settings files hold secrets. Only the empty example is kept.
+.env*
+!.env.example
+
+# Logs
+*.log
+/logs/
+
+# Vercel
+.vercel
+
+# Computer clutter
+.DS_Store
