@@ -50,6 +50,11 @@ For live numbers, copy `.env.example` to `.env.local` and fill it in. `.env.loca
 
 After you change a setting, redeploy so the site picks it up.
 
+If the repository is not in Vercel's list:
+
+- Vercel only imports a repository you own, or one owned by a GitHub organization where you are an owner, or a member with write access. A collaborator on someone else's personal repository cannot import it.
+- On the import screen pick the right GitHub account or organization at the top of the list, then click **Adjust GitHub App Permissions** and give Vercel access to this repository.
+
 ## Settings
 
 All of them are optional. The page still opens with none set, and `?sample` always works. Live numbers need the first three and `TCC_DASHBOARD_URL`.
