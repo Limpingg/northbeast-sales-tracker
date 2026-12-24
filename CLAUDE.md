@@ -35,6 +35,7 @@ District managers screenshot this view on a phone and post it in a group chat, s
 - On a computer it stays a table that uses the full width. Rows stop at 58 px tall and the card ends with the table, so a short list never stretches to fill the window.
 - A window 1180 px or wider adds columns after those nine: Visa, P360, T-Life and PPL for today, PPL for yesterday, PPL and projected GP for the month. Phones never get them.
 - When one store shows on a computer, the table lists that store's reps and the store is the last line. Reps use the same month targets as My team, so a rep trends the same in both places.
+- When a district's list is a single store, a phone draws that store's one-store page, big numbers that fill the screen, never one small card on an empty screen. The header names the store, and the other ranges go back to the district.
 
 ## Before you commit
 
