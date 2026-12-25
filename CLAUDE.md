@@ -17,15 +17,18 @@ This is the NorthBeast sales tracker's new look: one page (`public/tracker-v2.ht
 - Anything you tap is at least 44 px tall. Text keeps a contrast of 4.5 to 1 or better.
 - Every number is always on the page. No "See all" or "More" buttons that hide numbers.
 - Plain, short words on the page. Say what a number is and where it came from.
+- Nothing is printed over anything else and no table is cut, down to a 320 px phone. When two things do not fit side by side, the second one goes under the first (a note under its label, one button under the other, a tag under a store name), or a long name shrinks and then wraps. A wide table gets the full width of the page before it gets a sideways scroll.
 
 ## The numbers
 
 - BTS and HINT are never added together. The one place they combine is total boxes.
+- A box is a voice line, a BTS line, a HINT line, an upgrade or a prepaid line. A day's boxes are those five added up. A rate plan upgrade (moving a customer from a cheaper plan to a higher one) is shown on the page and never counts as a box. The month's boxes are the monthly sheet's own total, which counts them the same way.
+- PPL is GP over boxes. TBC is boxes over steps. T-Life is T-Life transactions over boxes, with a goal of 80%: every box should go through T-Life, and a box done outside it is a miss. PB3 acts are voice, BTS and HINT only.
 - A store's month target is 135% of its goal. Trending is where the number lands at today's pace: green at 135% and up or already hit, yellow from 110 to 134%, red under 110%.
 - A day's target is what is left to reach 135%, per day. While the store is open (10 to 8, Sunday 11 to 5, Eastern), green is on pace for the day's goal, yellow is on pace for 83% of it, red is under. Before a tenth of the open day has gone there is no pace yet, and the legend says when it starts. After closing, the same cut-offs judge the finished day. A day with no clock time is green at the goal, yellow from 75% of it, red under.
 - Every legend states its rule in numbers and has to be true for the hour on screen. If a line or a pace is not drawn, the legend does not mention it.
-- Rates (TBC, PPL, T-Life) are judged against their own goal, never trended: green at goal, yellow from 90% of it. PPL is a dash while GP is not above $0. T-Life is never printed over 100%.
-- A rep's month goals are used exactly as the goal sheet gives them, never rounded before the math. A count goal on screen is rounded up (12.2 reads "of 13"). One rep shows the same trend and color on My team, My Store, their own Home, the Screenshot table and the store pop-up.
+- Rates (TBC, PPL, T-Life) are judged against their own goal, never trended: green at goal, yellow from 90% of it. PPL is a dash while GP is not above $0, on every page and in every total row. T-Life is never printed over 100%.
+- A rep's month goals are used exactly as the goal sheet gives them, never rounded before the math. A count goal on screen is rounded up (12.2 reads "of 13"). One rep shows the same trend and color on My team, My Store, their own Home, the Screenshot table and the store pop-up, and the text a manager sends from My team says the same percent as the card it was opened from.
 - Pace is judged at the time of the read it is drawn from, and the legend names that time. A read from 11:05 AM is judged at 11:05 AM even if the page is opened later.
 - On a closed day (Thanksgiving, Christmas) there are no targets and no pace. The page says the stores are closed and talks about the next shift, never "today's target" or "by tonight". A day whose targets are not in yet says so.
 - A number that has not been posted is a dash, never 0.
@@ -39,7 +42,7 @@ District managers screenshot this view on a phone and post it in a group chat, s
 - A whole district fits on one phone screen with nothing cut off.
 - On a computer it stays a table that uses the full width. Rows stop at 58 px tall and the card ends with the table, so a short list never stretches to fill the window.
 - A window 1180 px or wider adds columns after those nine: Visa, P360, T-Life and PPL for today, PPL for yesterday, PPL and projected GP for the month. Phones never get them.
-- When one store shows on a computer, the table lists that store's reps and the store is the last line, labeled "Store total". Reps use the same month targets as My team, so a rep trends the same in both places. Today adds one "On pace for" line under the store's total, with the same pace numbers as the phone's bars.
+- When one store shows on a computer, the table lists that store's reps and the store is the last line, labeled "Store total". Reps use the same month targets as My team, so a rep trends the same in both places. Today adds one "On pace for" line under the store's total, with the same pace numbers as the phone's bars. In that line every number sits at the same height, and a label too long for its column wraps under its number ("$120 behind" then "pace"), never into the next column.
 - When a district's list is a single store, a phone draws that store's one-store page, big numbers that fill the screen, never one small card on an empty screen. The header names the store, and the other ranges go back to the district.
 - "Send as text" sits at the bottom right of the card, in the row of its footnote, on every size. It writes what the view shows as plain text (one store: its numbers one per line, each with how far it is behind or ahead of pace; a district: the total and how it is trending first, then a short block per store, GP high to low, then the total's own block) and opens the phone's share sheet, so nothing has to be saved as a picture. Where a browser has no share sheet it copies. The text is built from the same rows the view just drew, so it always matches the screen.
 
@@ -51,4 +54,4 @@ npm run build
 
 Then open `/?sample` and walk through every tab, on a phone size (402 wide) and on a computer (1280 wide), in light and dark.
 
-Check widths with the page's own font (Geist) loaded. A fallback font is narrower and hides label and number overlaps, most of all between 900 and 1100 px wide.
+Check widths with the page's own font (Geist) loaded. A fallback font is narrower and hides label and number overlaps, most of all between 900 and 1100 px wide. Also look at 320 and 360 px wide, at 900 to 1200 px wide where cards sit two to a row, and at a closed day.
