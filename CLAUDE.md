@@ -33,6 +33,9 @@ This is the NorthBeast sales tracker's new look: one page (`public/tracker-v2.ht
 - Pace is judged at the time of the read it is drawn from, and the legend names that time. A read from 11:05 AM is judged at 11:05 AM even if the page is opened later.
 - On a closed day (Thanksgiving, Christmas) there are no targets and no pace. The page says the stores are closed first, says when they open again, and talks about the next shift, never "today's target" or "by tonight". A rep's own next shift and month come before the store's. All stores and the Screenshot view show the month in the day's place, never a page of zeros. A district whose stores do not share a live day gets the same: Today says so and shows the month. A day whose targets are not in yet says so.
 - A number that has not been posted is a dash, never 0.
+- A store's daily need is rounded up to a whole dollar, and a district's is the sum of its stores, so the stores always add up to it.
+- When a rep's row has no color, it says why under the name: "Off today", "No target" or "Month hit".
+- Words about the line on a bar show only where a line is drawn, and name the time of the read.
 
 ## Screenshot view
 
@@ -43,7 +46,9 @@ District managers screenshot this view on a phone and post it in a group chat, s
 - A whole district fits on one phone screen with nothing cut off.
 - On a computer it stays a table that uses the full width. Rows stop at 58 px tall and the card ends with the table, so a short list never stretches to fill the window.
 - A window 1180 px or wider adds columns after those nine: Visa, P360, T-Life and PPL for today, PPL for yesterday, PPL and projected GP for the month. Phones never get them.
-- When one store shows on a computer, the table lists that store's reps and the store is the last line, labeled "Store total". Reps use the same month targets as My team, so a rep trends the same in both places. Today adds one "On pace for" line under the store's total, with the same pace numbers as the phone's bars. In that line every number sits at the same height with one short label under it ("$120 behind"), never into the next column.
+- When one store shows on a computer, the table lists that store's reps and the store is the last line, labeled "Store total". Reps use the same month targets as My team, so a rep trends the same in both places. Today adds one "On pace for" line under the store's total, with the same pace numbers as the phone's bars. In that line every number sits at the same height with one short label under it ("$120 behind"), never into the next column. The month adds a "Target 135%" line the same way. Its small label says "behind pace" or "ahead of pace", because the gap to the target is a different number.
+- Month pictures and the month text say what is needed per day to finish at 135%. In a text it gets its own line, because a line over 40 characters wraps badly in a chat.
+- When a store's reps show for today on a computer, each rep is colored against their own day, and the note says so.
 - When a district's list is a single store, a phone draws that store's one-store page, big numbers that fill the screen, never one small card on an empty screen. The header names the store, and the other ranges go back to the district.
 - "Send as text" sits at the bottom right of the card, in the row of its footnote, on every size. It writes what the view shows as plain text (one store: its numbers one per line, each with how far it is behind or ahead of pace; a district: the total and how it is trending first, then a short block per store, GP high to low, then the total's own block) and opens the phone's share sheet, so nothing has to be saved as a picture. Where a browser has no share sheet it copies. The text is built from the same rows the view just drew, so it always matches the screen.
 
