@@ -22,8 +22,9 @@ This is the NorthBeast sales tracker's new look: one page (`public/tracker-v2.ht
 
 - BTS and HINT are never added together. The one place they combine is total boxes.
 - A store's month target is 135% of its goal. Trending is where the number lands at today's pace: green at 135% and up or already hit, yellow from 110 to 134%, red under 110%.
-- A day's target is what is left to reach 135%, per day. Green is on pace, yellow is close, red is behind.
-- Rates (TBC, PPL, T-Life) are judged against their own goal, never trended.
+- A day's target is what is left to reach 135%, per day. While the store is open (10 to 8, Sunday 11 to 5, Eastern), green is on pace for the day's goal, yellow is on pace for 83% of it, red is under. Before a tenth of the open day has gone there is no pace yet, and the legend says when it starts. After closing, the same cut-offs judge the finished day. A day with no clock time is green at the goal, yellow from 75% of it, red under.
+- Every legend states its rule in numbers and has to be true for the hour on screen. If a line or a pace is not drawn, the legend does not mention it.
+- Rates (TBC, PPL, T-Life) are judged against their own goal, never trended: green at goal, yellow from 90% of it. PPL is a dash while GP is $0.
 
 ## Screenshot view
 
@@ -34,8 +35,9 @@ District managers screenshot this view on a phone and post it in a group chat, s
 - A whole district fits on one phone screen with nothing cut off.
 - On a computer it stays a table that uses the full width. Rows stop at 58 px tall and the card ends with the table, so a short list never stretches to fill the window.
 - A window 1180 px or wider adds columns after those nine: Visa, P360, T-Life and PPL for today, PPL for yesterday, PPL and projected GP for the month. Phones never get them.
-- When one store shows on a computer, the table lists that store's reps and the store is the last line. Reps use the same month targets as My team, so a rep trends the same in both places.
+- When one store shows on a computer, the table lists that store's reps and the store is the last line. Reps use the same month targets as My team, so a rep trends the same in both places. Today adds one "On pace for" line under the store's total, with the same pace numbers as the phone's bars.
 - When a district's list is a single store, a phone draws that store's one-store page, big numbers that fill the screen, never one small card on an empty screen. The header names the store, and the other ranges go back to the district.
+- "Send as text" sits at the bottom right of the card, in the row of its footnote, on every size. It writes what the view shows as plain text (one store: its numbers one per line; a district: a short block per store, GP high to low, then the total) and opens the phone's share sheet, so nothing has to be saved as a picture. Where a browser has no share sheet it copies. The text is built from the same rows the view just drew, so it always matches the screen.
 
 ## Before you commit
 
